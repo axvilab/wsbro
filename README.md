@@ -146,6 +146,13 @@ for WebSockets, and the smallest possible thing to deploy and understand.
 | [API](docs/api.md) | HTTP API, WebSocket protocol, error codes |
 | [Benchmarks](docs/benchmarks.md) | numbers and how to reproduce them |
 
+## From the author
+
+Curious about Rust? I wrote two books for Laravel developers:
+[Rust for Laravel Developers](https://leanpub.com/rust-for-laravel-developers) and
+[Loco for Laravel Developers](https://leanpub.com/loco-for-laravel-developers).
+More tools and posts on [axvi.dev](https://axvi.dev).
+
 ## License
 
 [MIT](LICENSE) © AxViLab
