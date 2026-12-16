@@ -16,9 +16,9 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
-  <a href="docs/laravel.md">Laravel guide</a> ·
+  <a href="docs/start/laravel.md">Laravel guide</a> ·
   <a href="#dashboard">Dashboard</a> ·
-  <a href="docs/benchmarks.md">Benchmarks</a> ·
+  <a href="docs/reference/benchmarks.md">Benchmarks</a> ·
   <a href="#documentation">Docs</a>
 </p>
 
@@ -30,7 +30,7 @@
   every Pusher SDK work unchanged. No package to install, no code to change.
 - **One binary, nothing else.** No PHP worker, no Node.js, no database. `docker run` and you are live.
 - **Fast and frugal.** 100,000 concurrent connections in 3.3 GB of RAM; 160,000 messages per second
-  with a p99 latency of 3 ms on one instance. [Benchmarks](docs/benchmarks.md)
+  with a p99 latency of 3 ms on one instance. [Benchmarks](docs/reference/benchmarks.md)
 - **A dashboard you will actually use.** Live debug console, presence members, test events,
   connections you can disconnect. Built in, works offline.
 - **Proven, not promised.** Every change runs a real Laravel 12 and 13 app with laravel-echo and
@@ -84,7 +84,7 @@ Echo.join('chat')
     .listenForWhisper('typing', (e) => {});
 ```
 
-Prefer the Pusher broadcaster, or setting up from scratch? See the [Laravel guide](docs/laravel.md).
+Prefer the Pusher broadcaster, or setting up from scratch? See the [Laravel guide](docs/start/laravel.md).
 
 ## Features
 
@@ -116,7 +116,7 @@ Prefer the Pusher broadcaster, or setting up from scratch? See the [Laravel guid
   </tr>
 </table>
 
-Enable it with `WSBRO_DASHBOARD_PASSWORD`. [More about the dashboard](docs/dashboard.md).
+Enable it with `WSBRO_DASHBOARD_PASSWORD`. [More about the dashboard](docs/guide/dashboard.md).
 
 ## How it compares
 
@@ -136,15 +136,15 @@ for WebSockets, and the smallest possible thing to deploy and understand.
 
 | | |
 |---|---|
-| [Laravel](docs/laravel.md) | Reverb drop-in, Pusher broadcaster, webhooks, troubleshooting |
-| [Configuration](docs/configuration.md) | every environment variable, multiple apps |
-| [Channels](docs/channels.md) | channel types, presence, client events, cache and user channels |
-| [Deployment](docs/deployment.md) | Docker, systemd, Nginx and Caddy with TLS, monitoring, production checklist |
-| [Scaling](docs/scaling.md) | one big instance, Redis and NATS, what is shared between instances |
-| [Webhooks](docs/webhooks.md) | events, format and signature verification |
-| [Dashboard](docs/dashboard.md) | pages and security |
-| [API](docs/api.md) | HTTP API, WebSocket protocol, error codes |
-| [Benchmarks](docs/benchmarks.md) | numbers and how to reproduce them |
+| [Laravel](docs/start/laravel.md) | Reverb drop-in, Pusher broadcaster, webhooks, troubleshooting |
+| [Configuration](docs/reference/configuration.md) | every environment variable, multiple apps |
+| [Channels](docs/guide/channels.md) | channel types, presence, client events, cache and user channels |
+| [Deployment](docs/guide/deployment.md) | Docker, systemd, Nginx and Caddy with TLS, monitoring, production checklist |
+| [Scaling](docs/guide/scaling.md) | one big instance, Redis and NATS, what is shared between instances |
+| [Webhooks](docs/guide/webhooks.md) | events, format and signature verification |
+| [Dashboard](docs/guide/dashboard.md) | pages and security |
+| [API](docs/reference/api.md) | HTTP API, WebSocket protocol, error codes |
+| [Benchmarks](docs/reference/benchmarks.md) | numbers and how to reproduce them |
 
 ## From the author
 

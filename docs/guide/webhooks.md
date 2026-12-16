@@ -1,3 +1,10 @@
+---
+title: Webhooks
+summary: Tell your backend when channels fill and empty and when users come and go.
+order: 2
+was: webhooks
+---
+
 # Webhooks
 
 WSBro tells your backend when channels become occupied or empty and when users join or leave presence
@@ -51,7 +58,7 @@ foreach ($webhook->get_events() as $event) {
 }
 ```
 
-This exact code runs in the [end-to-end tests](../examples/laravel/files/app/Http/Controllers/WebhookController.php).
+This exact code runs in the [end-to-end tests](../../examples/laravel/files/app/Http/Controllers/WebhookController.php).
 
 ## Delivery
 

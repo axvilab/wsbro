@@ -1,3 +1,10 @@
+---
+title: Dashboard
+summary: Watch connections, channels and events live, and send a test event.
+order: 3
+was: dashboard
+---
+
 # Dashboard
 
 A built-in admin panel at `http://your-server:6001/dashboard`. It is part of the binary: no Node.js,

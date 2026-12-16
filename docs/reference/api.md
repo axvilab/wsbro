@@ -1,4 +1,11 @@
-# API reference
+---
+title: API
+summary: The HTTP API, the WebSocket protocol and the error codes of WSBro.
+order: 2
+was: api
+---
+
+# API
 
 WSBro implements the [Pusher Channels HTTP API](https://pusher.com/docs/channels/library_auth_reference/rest-api/)
 and [WebSocket protocol 7](https://pusher.com/docs/channels/library_auth_reference/pusher-websockets-protocol/).

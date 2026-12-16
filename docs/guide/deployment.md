@@ -1,3 +1,10 @@
+---
+title: Deployment
+summary: Run WSBro in production with Docker or systemd, TLS and monitoring.
+order: 5
+was: deployment
+---
+
 # Deployment
 
 ## Docker

@@ -15,4 +15,4 @@ Security fixes go into the latest release.
 
 ## Hardening
 
-See the production checklist in [docs/deployment.md](docs/deployment.md#production-checklist).
+See the production checklist in [docs/guide/deployment.md](docs/guide/deployment.md#production-checklist).
