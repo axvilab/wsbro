@@ -22,7 +22,7 @@ docker run -d --name wsbro --restart unless-stopped \
 ```
 
 The image is about 20 MB, runs as an unprivileged user, has a built-in health check and supports
-`linux/amd64` and `linux/arm64`. Pin a version (`ghcr.io/axvilab/wsbro:0.2.0`) in production.
+`linux/amd64` and `linux/arm64`. Pin a version (`ghcr.io/axvilab/wsbro:0.2.1`) in production.
 
 ### Docker Compose next to Laravel
 
