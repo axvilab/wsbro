@@ -1,3 +1,10 @@
+---
+title: Channels
+summary: Public, private, presence, encrypted, cache and user channels of WSBro, and client events.
+order: 1
+was: channels
+---
+
 # Channels
 
 Channel type is decided by the name prefix, as on Pusher.

@@ -1,10 +1,17 @@
-# Laravel
+---
+title: WSBro with Laravel
+summary: Use WSBro in place of Reverb or Pusher in a Laravel application, without changing your code.
+order: 2
+was: laravel
+---
+
+# WSBro with Laravel
 
 WSBro speaks the Pusher protocol, which is also what Laravel Reverb speaks. Laravel and Laravel Echo
 do not need any package or code from WSBro: you point the existing `reverb` or `pusher` broadcaster at it.
 
 Tested end to end on every change with **Laravel 12 and 13** (also verified on 11), both the `reverb`
-and the `pusher` broadcaster, `laravel-echo` 2 and `pusher-js` 8. See [the test suite](../examples/laravel).
+and the `pusher` broadcaster, `laravel-echo` 2 and `pusher-js` 8. See [the test suite](../../examples/laravel).
 
 ## Option 1: replace Reverb (recommended)
 
@@ -122,21 +129,8 @@ Route::post('/wsbro/webhook', function (Request $request) {
 });
 ```
 
-Configure the URL with `webhook_url` per app or `WSBRO_WEBHOOK_URL` globally. See [webhooks](webhooks.md).
+Configure the URL with `webhook_url` per app or `WSBRO_WEBHOOK_URL` globally. See [webhooks](../guide/webhooks.md).
 
-## Queues
+## When something doesn't arrive
 
-`ShouldBroadcast` events go through your queue. If events "do not arrive", make sure a worker is running
-(`php artisan queue:work`) or use `ShouldBroadcastNow` for events that must go out immediately.
-
-## Troubleshooting
-
-Open the [dashboard](dashboard.md) and its **Debug console**: it shows every connection, subscription,
-failed authorization and event as it happens. If an event is not listed there, it never left Laravel.
-
-| Symptom | Likely cause |
-|---|---|
-| `connected`, but private channels fail with 403 | `routes/channels.php` returns false, or the user is not logged in |
-| Private channel fails with "Invalid signature" | Laravel and WSBro use different app secrets |
-| Browser cannot connect | `VITE_*_HOST`/`PORT` point to an address the browser cannot reach, or `WSBRO_ALLOWED_ORIGINS` blocks the site |
-| Events from `php artisan serve` never arrive | `artisan serve` hides container environment variables; check `php artisan config:show broadcasting` |
+[Troubleshooting](../guide/troubleshooting.md) goes through the usual causes.

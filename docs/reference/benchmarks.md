@@ -1,3 +1,10 @@
+---
+title: Benchmarks
+summary: How many connections and messages WSBro holds, and how to measure it yourself.
+order: 3
+was: benchmarks
+---
+
 # Benchmarks
 
 Measured on one machine (16 CPU cores, 30 GB RAM, Linux), WSBro and the load generator in separate

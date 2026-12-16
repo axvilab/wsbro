@@ -1,9 +1,16 @@
+---
+title: Scaling
+summary: How far one WSBro instance goes, and how to run several with Redis or NATS.
+order: 6
+was: scaling
+---
+
 # Scaling
 
 ## Start with one instance
 
 One WSBro process held **100,000 concurrent connections in 3.3 GB of RAM** in our
-[benchmarks](benchmarks.md), and delivers 160,000 messages per second with a p99 latency of 3 ms.
+[benchmarks](../reference/benchmarks.md), and delivers 160,000 messages per second with a p99 latency of 3 ms.
 Most applications never need more than one instance; scale vertically first.
 
 What to tune on a big single instance:
@@ -48,8 +55,7 @@ instance A, 200,000 of 200,000 messages delivered, no duplicates.
 | Channel and user counts in the HTTP API, dashboard, webhooks | ❌ per instance |
 | Connection limits | ❌ per instance |
 
-If your app relies on exact presence member lists, run a single instance (it scales far) until a
-shared presence store is added (see the roadmap in the README).
+If your app relies on exact presence member lists, run a single instance: it goes far.
 
 ### Load balancer
 

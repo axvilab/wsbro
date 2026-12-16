@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+No change in how the server works.
+
+- The documentation has sections, a start, an installation and a troubleshooting page.
+
 ## 0.2.0
 
 A rewrite focused on correctness, security and running in production.

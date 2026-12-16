@@ -1,3 +1,10 @@
+---
+title: Configuration
+summary: Every environment variable of WSBro, and several applications on one server.
+order: 1
+was: configuration
+---
+
 # Configuration
 
 WSBro is configured with environment variables only. Invalid values stop the server at startup with
@@ -45,7 +52,7 @@ WSBRO_APPS='[
 | `WSBRO_PORT` | `6001` | Port to listen on |
 | `WSBRO_TLS_CERT`, `WSBRO_TLS_KEY` | | Serve TLS directly (both required). Usually a reverse proxy does this |
 | `WSBRO_ALLOWED_ORIGINS` | `*` | Comma-separated sites allowed to open WebSockets: `example.com,*.example.com`. Scheme is optional |
-| `WSBRO_DASHBOARD_PASSWORD` | | Enables the [dashboard](dashboard.md). Without it the dashboard is off |
+| `WSBRO_DASHBOARD_PASSWORD` | | Enables the [dashboard](../guide/dashboard.md). Without it the dashboard is off |
 | `WSBRO_LOG_LEVEL` | `info` | `debug`, `info`, `warn`, `error` |
 | `WSBRO_LOG_FORMAT` | `console` | `console` for humans, `json` for log collectors |
 
@@ -63,7 +70,7 @@ WSBRO_APPS='[
 
 | Variable | Default | Description |
 |---|---|---|
-| `WSBRO_ADAPTER` | `memory` | `memory` (one instance), `redis` or `nats`. See [scaling](scaling.md) |
+| `WSBRO_ADAPTER` | `memory` | `memory` (one instance), `redis` or `nats`. See [scaling](../guide/scaling.md) |
 | `WSBRO_REDIS_ADDR` | `localhost:6379` | Redis address |
 | `WSBRO_REDIS_PASSWORD` | | Redis password |
 | `WSBRO_REDIS_DB` | `0` | Redis database |
@@ -73,7 +80,7 @@ WSBRO_APPS='[
 
 | Variable | Default | Description |
 |---|---|---|
-| `WSBRO_WEBHOOK_URL` | | Webhook URL for apps that do not set their own. See [webhooks](webhooks.md) |
+| `WSBRO_WEBHOOK_URL` | | Webhook URL for apps that do not set their own. See [webhooks](../guide/webhooks.md) |
 
 ## Go runtime
 
